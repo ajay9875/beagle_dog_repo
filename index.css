@@ -1,0 +1,24 @@
+h1, h2 {
+    text-decoration: underline;
+}
+.desc, .images, .trivia {
+    width: 100%;
+    max-width: 1200px;
+    padding: 50px;
+}
+
+.desc{
+  border: 1px groove gray;
+  border-radius: 8px;
+}
+
+.images {
+    display: flex;
+    gap: 20px;
+}
+
+.images img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+}
